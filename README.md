@@ -1,4 +1,4 @@
-# InboxLens — Message Classification Lab
+# SMS Spam Detection with TF-IDF
 
 InboxLens classifies short SMS messages in the browser. Type a message, inspect the words that influence its spam score, and compare the result with the model’s measured precision and recall.
 
