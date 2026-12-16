@@ -1,10 +1,10 @@
 # SMS Spam Detection with TF-IDF
 
-InboxLens classifies short SMS messages in the browser. Type a message, inspect the words that influence its spam score, and compare the result with the model’s measured precision and recall.
+The model classifies short SMS messages in the browser. Type a message, inspect the words that influence its spam score, and compare the result with the model’s measured precision and recall.
 
 **By Solanki Om Narendra · [SOLANKYYY](https://github.com/SOLANKYYY)**
 
-**[Open InboxLens and classify an SMS](https://inboxlens-message-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
+**[Open SMS Spam Detection and classify an SMS](https://inboxlens-message-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
 
 ## Try the experiment
 
@@ -14,7 +14,7 @@ InboxLens classifies short SMS messages in the browser. Type a message, inspect 
 
 ## Run locally
 
-Open `OPEN-InboxLens.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
+Open `OPEN-tfidf-sms-spam-classification.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
 
 ```sh
 python -m http.server 8000
@@ -60,7 +60,7 @@ After editing HTML, CSS, JavaScript or model data, regenerate the one-file previ
 | `research/original/` | Original code/data snapshots |
 | `research/` | Provenance and evaluation notes |
 | `tests/` | Numeric parity and interaction checks |
-| `OPEN-InboxLens.html` | Self-contained main-page preview |
+| `OPEN-tfidf-sms-spam-classification.html` | Self-contained main-page preview |
 
 The original SMS dataset and Python experiment are available in [the research archive](research/original/). The [export script](scripts/export_model.py) builds the model used by the browser.
 

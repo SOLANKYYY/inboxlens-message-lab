@@ -1,4 +1,4 @@
-# InboxLens: dataset and evidence
+# SMS Spam Detection: dataset and evidence
 
 5,574 raw rows; 5,159 normalized unique messages; 415 removed; 4,127 train / 1,032 test. Accuracy 96.32%, spam precision 100.00%, spam recall 70.31%. Exact normalized duplicate messages cannot cross the split; near-duplicates may remain.
 
@@ -16,5 +16,5 @@ Messages are lowercased and trimmed for duplicate detection before a stratified 
 
 ## Sources
 
-- [Original repository](https://github.com/SOLANKYYY/Spam-Email-Detection-ML-Project)
+- [Original repository](https://github.com/SOLANKYYY/tfidf-sms-spam-classification)
 - [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) — the supplied text has the same format and recognizable examples; upstream acquisition is not documented in the repository.

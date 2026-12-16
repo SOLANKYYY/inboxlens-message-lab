@@ -1,8 +1,8 @@
 # GitHub repository details
 
-Display name: **InboxLens — Message Classification Lab**
+Display name: **SMS Spam Detection with TF-IDF**
 
-Suggested repository name: `inboxlens-message-lab`
+Repository name: `tfidf-sms-spam-classification`
 
 Description (paste in About):
 
@@ -18,11 +18,11 @@ In About, keep Deployments enabled. Show Releases or Packages only if you use th
 
 ## Rename after pushing
 
-In the existing GitHub repository, open Settings → General → Repository name. Enter `inboxlens-message-lab` and choose Rename. Then, inside your local Git clone:
+In the existing GitHub repository, open Settings → General → Repository name. Enter `tfidf-sms-spam-classification` and choose Rename. Then, inside your local Git clone:
 
 ```powershell
-git remote set-url origin https://github.com/SOLANKYYY/inboxlens-message-lab.git
-python scripts/update_repo_links.py inboxlens-message-lab
+git remote set-url origin https://github.com/SOLANKYYY/tfidf-sms-spam-classification.git
+python scripts/update_repo_links.py tfidf-sms-spam-classification
 python scripts/build_standalone.py
 git add .
 git commit -m "Update repository links after rename"
